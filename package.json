@@ -15,7 +15,8 @@
     "logs:dev": "wrangler tail --config wrangler.dev.jsonc",
     "test": "vitest",
     "test:watch": "vitest --watch",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "typecheck": "npm run type-check"
   },
   "dependencies": {
     "@slack/web-api": "^7.10.0",
