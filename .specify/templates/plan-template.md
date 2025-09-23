@@ -47,7 +47,13 @@
 ## Constitution Check
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+**NestJS Best Practices**: □ Research completed for domain-specific NestJS patterns  
+**SOLID Principles**: □ Architecture adheres to Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion  
+**Test-First Development**: □ Test strategy defined before implementation  
+**Modular Architecture**: □ Clear module boundaries and interfaces defined  
+**Observability & Documentation**: □ Logging strategy and documentation plan established  
+**Technology Standards**: □ TypeScript strict mode, proper typing, NestJS recommended libraries  
+**Code Quality Gates**: □ ESLint, Prettier, test coverage requirements defined
 
 ## Project Structure
 
@@ -209,4 +215,4 @@ ios/ or android/
 - [ ] Complexity deviations documented
 
 ---
-*Based on Constitution v2.1.1 - See `/memory/constitution.md`*
+*Based on Constitution v1.0.0 - See `/memory/constitution.md`*
